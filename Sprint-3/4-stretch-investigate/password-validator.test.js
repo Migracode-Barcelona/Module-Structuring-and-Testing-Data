@@ -24,3 +24,38 @@ test("password has at least 5 characters", () => {
     expect(result).toEqual(true);
 }
 );
+test ("password has at least one uppercase letter", () => {
+expect(isValidPassword("abcde")).toEqual(false);
+expect(isValidPassword("Abcde")).toEqual(true);
+
+
+const isValidPassword = require("./password-validator");
+test("password has at least 5 characters", () => {
+    // Arrange
+    const password = "12345";
+    // Act
+    const result = isValidPassword(password);
+    // Assert
+    expect(result).toEqual(true);
+}
+);
+test ("password has at least one uppercase letter", () => {
+expect(isValidPassword("abcde")).toEqual(false);
+expect(isValidPassword("Abcde")).toEqual(true);
+});
+test ("password has at least one lowercase letter", () => {
+expect(isValidPassword("ABCDE")).toEqual(false);
+expect(isValidPassword("Abcde")).toEqual(true);
+});
+test ("password has at least one number", () => {
+expect(isValidPassword("Abcde")).toEqual(false);
+expect(isValidPassword("Abcde1")).toEqual(true);
+});
+test ("password has at least one special character", () => {
+expect(isValidPassword("Abcde1")).toEqual(false);
+expect(isValidPassword("Abcde1!")).toEqual(true);
+});
+test ("password is not a previous password", () => {
+expect(isValidPassword("Abcde1!")).toEqual(true);
+expect(isValidPassword("Abcde1!")).toEqual(false);
+}); 

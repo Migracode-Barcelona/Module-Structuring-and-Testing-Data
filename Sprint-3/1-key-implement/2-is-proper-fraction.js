@@ -28,6 +28,10 @@ function assertEquals(actualOutput, targetOutput) {
 const properFraction = isProperFraction(2, 3);
 assertEquals(properFraction, true);
 
+const isProperFraction = require("./2-is-proper-fraction");
+test should return true for a proper fraction", () => {
+  expect(isProperFraction(2, 3)).toEqual(true);
+}); 
 // Improper Fraction check:
 // Input: numerator = 5, denominator = 2
 // target output: false
@@ -35,19 +39,32 @@ assertEquals(properFraction, true);
 const improperFraction = isProperFraction(5, 2);
 assertEquals(improperFraction, false);
 
+test("should return false for an improper fraction", () => {
+  expect(isProperFraction(5, 2)).toEqual(false);
+}); 
+
 // Negative Fraction check:
 // Input: numerator = -4, denominator = 7
 // target output: true
 // Explanation: The fraction -4/7 is a proper fraction because the absolute value of the numerator (4) is less than the denominator (7). The function should return true.
 const negativeFraction = isProperFraction(-4, 7);
 // ====> complete with your assertion
-
+test("should return true for a negative proper fraction", () => {
+  expect(isProperFraction(-4, 7)).toEqual(true);
+});
 // Equal Numerator and Denominator check:
 // Input: numerator = 3, denominator = 3
 // target output: false
 // Explanation: The fraction 3/3 is not a proper fraction because the numerator is equal to the denominator. The function should return false.
 const equalFraction = isProperFraction(3, 3);
+test("should return false for a fraction with equal numerator and denominator", () => {
+  expect(isProperFraction(3, 3)).toEqual(false);
+});
+
 // ====> complete with your assertion
 
 // Stretch:
 // What other scenarios could you test for?
+test("should return false for a fraction with equal numerator and denominator", () => {
+  expect(isProperFraction(3, 3)).toEqual(false);
+});
