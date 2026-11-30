@@ -16,3 +16,8 @@ function getAngleType(angle) {
 // We will upgrade our approach to ES6 modules in the next course module, so for now 
 // we have just written the CommonJS module.exports syntax for you
 module.exports = getAngleType;
+
+if (angle < 90) return "Acute angle";
+if (angle > 90 && angle < 180) return "Obtuse angle";
+if (angle === 180) return "Straight angle";
+if (angle > 180 && angle < 360) return "Reflex angle";  
