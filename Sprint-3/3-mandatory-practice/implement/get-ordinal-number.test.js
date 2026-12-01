@@ -11,3 +11,13 @@ const getOrdinalNumber = require("./get-ordinal-number");
 test("should return '1st' for 1", () => {
     expect(getOrdinalNumber(1)).toEqual("1st");
     });
+
+test("should return '22nd' for 22", () => {
+    expect(getOrdinalNumber(22)).toEqual("22nd");
+    });
+
+test("should return '100th for 100", () => {
+    expect(getOrdinalNumber(100)).toEqual("100th");
+    });
+
+    // show 1 failed, without exceptional case for 11,12 and 13.
