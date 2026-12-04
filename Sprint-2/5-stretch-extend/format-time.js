@@ -8,15 +8,21 @@ function formatAs12HourClock(time) {
   const paddedTime = (time).padStart(5, "0")
   const hours = Number(paddedTime.slice(0, 2)); // 23
   const minutes = Number(paddedTime.slice(-2)); // 5
-
-if (minutes >= 60 || hours > 24) {
-  return "Input Error"
-}
+  if (isNaN(minutes) || isNaN(hours)) {
+    return "Input Error";
+  }
+  if (minutes >= 60 || hours > 24) {
+    return "Input Error"; 
+  }
 
   const formatMinutes = minutes.toString().padStart(2,"0"); // "05"
   const formatHourT1 = (hours - 12).toString().padStart(2,"0"); // "11"
 
   if (hours > 12) { // 23 > 12
+    const formatHourT4 = "00";
+    if (hours === 24) {
+      return `${formatHourT4}:${formatMinutes} am`;
+    }
     return `${formatHourT1}:${formatMinutes} pm`; // "11:05 pm"
   }
   const formatHourT2 = hours.toString().padStart(2,"0")
@@ -27,10 +33,7 @@ if (minutes >= 60 || hours > 24) {
   if (hours === 12) {
     return `${formatHourT3}:${formatMinutes} pm`;
   }
-  const formatHourT4 = (hours).toString().padStart(2,"0");
-  if (hours === 24) {
-    return `${formatHourT4}:${formatMinutes} am`;
-  }
+  
 }
 
 console.log(formatAs12HourClock("6:40")); // predit = 06:40 am
