@@ -9,6 +9,8 @@ let lastName = "Johnson";
 // using the .charat(0) we only get the value of the first index in the string. 
 
 let initials = `${firstName.charAt()}${middleName.charAt()}${lastName.charAt()}`;
+// if no index provided it uses zero as defualt 
+// we use ${} to reference a variable inside the tempate literal
 
 // https://www.google.com/search?q=get+first+character+of+string+mdn
 
