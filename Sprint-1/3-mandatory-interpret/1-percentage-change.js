@@ -24,3 +24,5 @@ console.log(`The percentage change is ${percentageChange}`);
 // e) Describe what the expression Number(carPrice.replaceAll(",","")) is doing - what is the purpose of this expression?
 // The replaceAll() removes the comma and the number() convert the string into number. Since we will use the value into mathemical operatiopn
 // we need to remove the comma in 10,000 and convert it into number. 
+// https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number
+// https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/replaceAll
