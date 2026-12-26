@@ -1,10 +1,10 @@
-// const minimum = 1;
-// const maximum = 100;
+const minimum = 1;
+const maximum = 100;
 
-const minimum = 5;
-const maximum = 9;
+// const minimum = 5;
+// const maximum = 9;
 
-// const num = Math.floor(Math.random() * (maximum - minimum + 1)) + minimum;
+const num = Math.floor(Math.random() * (maximum - minimum + 1)) + minimum;
 // const num1 = Math.floor(Math.random());
 // const num2 = Math.floor(Math.random() * (maximum - minimum + 1));
 
@@ -12,14 +12,9 @@ const maximum = 9;
 // // it will never get the maximum number since it doesn´t have the + minimum for 
 // console.log(num1);
 // //would always gets zero because of the Math.floor
-// console.log(num);
+console.log(num);
 
-const random = Math.random();
-const stretched = random * (maximum - minimum + 1);
-const floored = Math.floor(stretched);
-const shifted = floored + minimum;
 
-console.log(random, stretched, floored, shifted);
 
 
 
@@ -34,10 +29,10 @@ console.log(random, stretched, floored, shifted);
 // Math.floor() rounds down to the nearest whole number 
 // Math.random() give random decimal number from zero but would never reach 1 
 // (maximum - minimum + 1) counts possible number examlpe [min 3 max 6  6-3 = 3 +1 = 4 so Math.random()*4]
-// the +1 counts the starting number 
+// the +1 decides how many results there are
 // Math.random()* 100 
 // Math.floor round down to the nearest whole number 
-// then + minimum without this you won´t get 100 you´ll only get 99. 
+//  + minimum decides where they start
 
 
 // const students = ["Ana", "Luis", "Mei", "Omar"];
